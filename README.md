@@ -1,6 +1,6 @@
 # Nepal Hospital Finder - Smart Healthcare Navigation
 
-![Nepal Hospital Finder](https://via.placeholder.com/800x400?text=Nepal+Hospital+Finder)
+![Nepal Hospital Finder](https://unsplash.com/photos/a-pink-and-blue-object-sitting-on-top-of-a-white-surface-_eW-1Ay4_nE)
 
 ![alt text](images/image.png)
 ![alt text](images/image-1.png)
